@@ -1,9 +1,6 @@
 1.	[[EJ3-1]]
 
-2.	Realiza una clase Finanzas que convierta dólares a euros y viceversa. Codifica los métodos dolaresToEuros y eurosToDolares. Prueba que dicha clase funciona correctamente haciendo conversiones entre euros y dólares.
-La clase tiene que tener:
-•	Un constructor Finanzas () por defecto, el cual establecerá el cambio Dólar-Euro en 1.36.
-•	Un constructor Finanzas (double), el cual permitirá configurar el cambio dólar-euro.
+2.	[[Ej3-2]]
 
 3.	Realiza una clase MiNumero que proporcione el doble, triple y cuádruple de un número proporcionado en su constructor (realiza un método para doble, otro para triple y otro para cuádruple). Haz que la clase tenga un método main y comprueba los distintos métodos.
 
